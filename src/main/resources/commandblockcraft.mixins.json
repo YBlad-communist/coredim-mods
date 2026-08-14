@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "net.commandblockcraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EnderPearlMixin",
+    "BlockItemMixin",
+    "CommandBlockExecutorMixin",
+    "OperatorOnlyBlockItemMixin",
+    "GravityBlockMixin",
+    "LivingEntityAirMixin",
+    "MoonGravityMixin",
+    "PlayerGravityMixin",
+    "BrewingRecipeRegistryMixin",
+    "PotionContentsComponentMixin",
+    "PotionEntityMixin"
+  ],
+  "client": [
+    "SkyRenderingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

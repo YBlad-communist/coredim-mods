@@ -1,0 +1,11 @@
+{
+    "type": "coredim:core",
+    "generator": {
+        "type": "minecraft:noise",
+        "settings": "coredim:core",
+        "biome_source": {
+            "type": "minecraft:fixed",
+            "biome": "coredim:core"
+        }
+    }
+}

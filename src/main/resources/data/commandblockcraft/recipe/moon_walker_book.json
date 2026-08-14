@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "EEE",
+        "EBE",
+        "EEE"
+    ],
+    "key": {
+        "B": "minecraft:book",
+        "E": "minecraft:ender_pearl"
+    },
+    "result": {
+        "id": "minecraft:enchanted_book",
+        "components": {
+            "minecraft:stored_enchantments": {
+                "commandblockcraft:moon_walker": 1
+            }
+        }
+    }
+}

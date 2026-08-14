@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "OOO",
+        "OBO",
+        "OOO"
+    ],
+    "key": {
+        "B": "minecraft:book",
+        "O": "minecraft:obsidian"
+    },
+    "result": {
+        "id": "minecraft:enchanted_book",
+        "components": {
+            "minecraft:stored_enchantments": {
+                "coredim:bulldozer": 1
+            }
+        }
+    }
+}

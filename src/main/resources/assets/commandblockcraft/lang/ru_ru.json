@@ -1,0 +1,7 @@
+{
+  "item.commandblockcraft.command_module": "Командный модуль",
+  "item.commandblockcraft.sculk_module": "Заражённый скалком модуль",
+  "item.commandblockcraft.space_suit": "Скафандр",
+  "itemGroup.commandblockcraft": "Command Block Craft",
+  "enchantment.commandblockcraft.moon_walker": "Луноходы"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GRG",
+    "OBO",
+    "NCN"
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "R": "minecraft:repeater",
+    "O": "minecraft:observer",
+    "B": "minecraft:redstone_block",
+    "N": "minecraft:netherite_block",
+    "C": "minecraft:comparator"
+  },
+  "result": {
+    "id": "minecraft:command_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "commandblockcraft:block/programmer_side",
+    "down": "commandblockcraft:block/programmer_side",
+    "up": "commandblockcraft:block/programmer_top",
+    "north": "commandblockcraft:block/programmer_front",
+    "south": "commandblockcraft:block/programmer_back",
+    "east": "commandblockcraft:block/programmer_side",
+    "west": "commandblockcraft:block/programmer_side"
+  }
+}

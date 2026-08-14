@@ -1,0 +1,5 @@
+{
+    "variants": {
+        "": { "model": "coredim:block/core_magma" }
+    }
+}

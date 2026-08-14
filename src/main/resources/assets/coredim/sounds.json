@@ -1,0 +1,8 @@
+{
+  "crowd_laugh": {
+    "sounds": [
+      {"name": "coredim:crowd_laugh", "stream": true}
+    ],
+    "subtitle": "subtitle.coredim.crowd_laugh"
+  }
+}

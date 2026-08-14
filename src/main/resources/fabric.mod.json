@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "coredim",
+  "version": "${version}",
+  "name": "Core Dimension",
+  "description": "Добавляет измерение ядра и луны",
+  "authors": [],
+  "contact": {},
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.coredim.CoreDimMod",
+      "net.commandblockcraft.CommandBlockCraftMod"
+    ],
+    "client": [
+      "net.commandblockcraft.client.ShadowClientMod",
+      "net.commandblockcraft.CommandBlockCraftClient",
+      "net.coredim.sonicboom.SonicBoomClient"
+    ]
+  },
+  "mixins": [
+    "coredim.mixins.json",
+    "commandblockcraft.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

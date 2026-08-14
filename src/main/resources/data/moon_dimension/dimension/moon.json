@@ -1,0 +1,11 @@
+{
+    "type": "moon_dimension:moon",
+    "generator": {
+        "type": "minecraft:noise",
+        "settings": "moon_dimension:moon",
+        "biome_source": {
+            "type": "minecraft:fixed",
+            "biome": "moon_dimension:moon"
+        }
+    }
+}

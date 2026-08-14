@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.coredim.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BulldozerMixin",
+    "CoreDamageMixin",
+    "NetherPortalOpenMixin",
+    "PortalPreventionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
