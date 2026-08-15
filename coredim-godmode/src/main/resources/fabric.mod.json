@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "coredim-godmode",
+  "version": "${version}",
+  "name": "CoreDim GodMode",
+  "description": "Server admin invisibility: silent join/leave, hidden from tab, god-like chat title, lightning reveal",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "net.commandblockcraft.godmode.GodModeMod"
+    ]
+  },
+  "mixins": [
+    "coredim_godmode.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

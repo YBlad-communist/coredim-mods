@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "net.commandblockcraft.godmode.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerManagerMixin",
+    "ServerPlayNetworkHandlerMixin",
+    "ServerPlayerEntityMixin",
+    "ServerChunkLoadingManagerAccessor",
+    "EntityTrackerAccessor",
+    "PlayerListEntryMixin",
+    "PlayerListS2CPacketMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
